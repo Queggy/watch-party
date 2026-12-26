@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Install Watch Party</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1280px;height:720px;overflow:hidden;background:#143642;color:#fff;font:22px/1.35 system-ui,"Segoe UI",sans-serif;position:relative}
+.scene,.cap{position:absolute;inset:0;opacity:0}
+.cap{height:150px;padding:28px 80px 0 176px}
+.cap b{position:absolute;left:80px;top:30px;width:72px;height:72px;border-radius:50%;background:#ffc857;color:#143642;font-size:40px;display:grid;place-items:center}
+.cap h2{font-size:40px;line-height:1.15;font-weight:700}
+.cap p{font-size:25px;color:#cfe3e8;margin-top:6px}
+.big{display:flex;flex-direction:column;justify-content:center;padding:0 120px;gap:22px}
+.big h1{font-size:84px;line-height:1.05}
+.big p{font-size:34px;color:#cfe3e8}
+.win{position:absolute;left:80px;top:158px;width:1120px;height:524px;background:#fff;color:#1f1f1f;border-radius:14px;overflow:hidden}
+.bar{height:62px;background:#dfe5ec;display:flex;align-items:center;gap:14px;padding:0 18px}
+.addr{flex:1;height:42px;border-radius:21px;background:#fff;padding:0 20px;display:flex;align-items:center;font-size:23px}
+.ico{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;flex:none}
+.w{background:#666;color:#fff;border-radius:6px;display:grid;place-items:center;font-weight:600;flex:none}
+.body{position:absolute;top:62px;left:0;right:0;bottom:0}
+.pill{border:2px solid #a8c7fa;color:#0b57d0;border-radius:24px;padding:8px 22px;font-size:21px;font-weight:600;display:inline-block}
+.tog{width:56px;height:32px;border-radius:16px;border:2px solid #747775;background:#e3e3e3;position:relative}
+.tog i{position:absolute;top:50%;left:6px;width:16px;height:16px;border-radius:50%;background:#747775;transform:translateY(-50%)}
+.folder{width:150px;text-align:center;font-size:22px}
+.folder svg,.file svg{display:block;margin:0 auto 8px}
+.desk{position:absolute;left:80px;top:158px;width:1120px;height:524px;border-radius:14px;background:#1f4a59}
+.row{display:flex;align-items:center;gap:16px;height:56px;padding:0 18px;border-radius:8px;font-size:23px}
+.dialog{position:absolute;left:190px;top:40px;width:740px;height:390px;background:#f7f8fa;border-radius:12px;box-shadow:0 12px 40px #0007;padding:22px}
+.btn{position:absolute;right:22px;bottom:20px;background:#0b57d0;color:#fff;border-radius:8px;padding:10px 24px}
+#cur{position:absolute;left:0;top:0;width:44px;z-index:9;filter:drop-shadow(0 2px 3px #0008)}
+#rip{position:absolute;width:80px;height:80px;margin:-40px;border-radius:50%;border:6px solid #f08a24;z-index:8;opacity:0}
+.panel{position:absolute;right:0;top:0;bottom:0;width:380px;background:#fff;border-left:2px solid #d5d8dd;padding:20px;font-size:21px}
+.inp{border:2px solid #d5d8dd;border-radius:8px;height:46px;padding:7px 12px;margin:4px 0 12px}
+.pb{border:2px solid #d5d8dd;border-radius:8px;height:46px;display:grid;place-items:center}
+</style>
+<body>
+<div class="scene big" id="s0"><h1>Install Watch Party</h1><p>For Chrome on Mac or Windows</p></div>
+
+<div class="cap" id="c1"><b>1</b><h2>Unzip watch-party.zip</h2><p>Mac: double-click it. Windows: right-click, then Extract All.</p></div>
+<div class="cap" id="c2"><b>2</b><h2>Go to chrome://extensions</h2><p>Type it in Chrome’s address bar and press Enter.</p></div>
+<div class="cap" id="c3"><b>3</b><h2>Turn on Developer mode</h2><p>It’s in the top right. Leave it on.</p></div>
+<div class="cap" id="c4"><b>4</b><h2>Click Load unpacked</h2><p>This button appears once Developer mode is on.</p></div>
+<div class="cap" id="c5"><b>5</b><h2>Pick the extension folder</h2><p>Open watch-party (twice on Windows), then choose extension.</p></div>
+<div class="cap" id="c6"><b>6</b><h2>Pin it to the toolbar</h2><p>Click the puzzle piece, then the pin. It may already be pinned.</p></div>
+<div class="cap" id="c7"><b>7</b><h2>Join the party</h2><p>Click the W icon and enter your friend’s code. You’ll get a link to the video.</p></div>
+
+<div class="scene" id="desk"><div class="desk">
+  <div class="file" id="zip" style="position:absolute;left:250px;top:150px;width:200px;text-align:center"><svg width="110" height="130" viewBox="0 0 110 130"><path d="M8 4h66l28 28v94H8z" fill="#fff"/><path d="M74 4v28h28z" fill="#c9d6dc"/><path d="M48 10h12v10H48zM40 20h12v10H40zM48 30h12v10H48zM40 40h12v10H40zM48 50h12v10H48z" fill="#5c7a86"/><rect x="42" y="64" width="24" height="30" rx="4" fill="#5c7a86"/></svg>watch-party.zip</div>
+  <div class="folder" id="out" style="position:absolute;left:690px;top:160px;width:180px"><svg width="150" height="116" viewBox="0 0 150 116"><path d="M6 14a8 8 0 0 1 8-8h40l14 16h68a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8z" fill="#ffc857"/><path d="M6 40h138v62a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8z" fill="#ffd983"/></svg>watch-party</div>
+  <svg id="arrow" style="position:absolute;left:500px;top:190px" width="140" height="60"><path d="M4 30h118M96 8l28 22-28 22" fill="none" stroke="#ffc857" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <p id="keep" style="position:absolute;left:0;right:0;bottom:50px;text-align:center;font-size:28px">Keep this folder. Chrome needs it to stay where it is.</p>
+</div></div>
+
+<div class="scene" id="chrome"><div class="win">
+  <div class="bar"><div class="addr"><span id="addr"></span><span id="caret" style="width:2px;height:26px;background:#0b57d0"></span></div>
+    <div class="ico" id="pinned"><div class="w" style="width:32px;height:32px;font-size:19px">W</div></div>
+    <div class="ico" id="puzzle"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2" stroke-linejoin="round"><path d="M4 7h5V5.500a2 2 0 0 1 4 0V7h5v5h1.500a2 2 0 0 1 0 4H18v5H4v-5h1a2 2 0 0 0 0-4H4z"/></svg></div></div>
+  <div class="body" id="ext">
+    <div style="height:76px;display:flex;align-items:center;padding:0 28px;font-size:29px;font-weight:600">Extensions<span style="margin-left:auto;font-size:22px;font-weight:400;margin-right:16px">Developer mode</span><div class="tog" id="tog"><i id="knob"></i></div></div>
+    <div id="tools" style="padding:4px 28px 14px;display:flex;gap:16px;border-bottom:2px solid #e3e3e3"><span class="pill" id="load">Load unpacked</span><span class="pill">Pack extension</span><span class="pill">Update</span></div>
+    <div id="card" style="position:absolute;left:300px;top:178px;width:520px;height:200px;border-radius:12px;box-shadow:0 1px 6px #0005;padding:26px;display:flex;gap:22px"><div class="w" style="width:60px;height:60px;font-size:32px">W</div><div><div style="font-size:25px;font-weight:600">Watch Party</div><div style="color:#555">Watch videos in sync with friends.</div></div><div class="tog" style="position:absolute;right:24px;bottom:22px;background:#0b57d0;border-color:#0b57d0"><i style="left:29px;width:20px;height:20px;background:#fff"></i></div></div>
+    <div class="dialog" id="dlg"><div style="font-weight:600;font-size:24px;margin-bottom:14px" id="dlgT">Downloads</div>
+      <div class="row" id="r1"><svg width="40" height="32" viewBox="0 0 150 116"><path d="M6 14a8 8 0 0 1 8-8h40l14 16h68a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8z" fill="#f0b429"/></svg><span id="r1t">watch-party</span></div>
+      <div class="row" id="r2" style="color:#777"><svg width="40" height="32" viewBox="0 0 40 32"><path d="M9 1h15l7 7v23H9z" fill="#c9ced6"/></svg>README.md</div>
+      <div class="btn" id="sel">Select</div></div>
+  </div>
+  <div id="menu" style="position:absolute;right:16px;top:66px;width:400px;background:#fff;border-radius:12px;box-shadow:0 8px 30px #0006;padding:18px"><div style="font-weight:600;font-size:23px;margin-bottom:8px">Extensions</div><div class="row" style="padding:0"><div class="w" style="width:34px;height:34px;font-size:20px">W</div>Watch Party<svg id="pin" style="margin-left:auto" width="34" height="34" viewBox="0 0 24 24" stroke="#444" stroke-width="1.800" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M8 3h8l-1.500 2v6l3 3.500h-11l3-3.500V5zM12 14.500V21"/></svg></div></div>
+  <div class="body" id="movie" style="background:#0f1115">
+    <svg width="740" height="462" viewBox="0 0 740 462"><rect width="740" height="462" fill="#23384a"/><circle cx="560" cy="120" r="46" fill="#ffe3a3"/><path d="M0 330l170-150 130 110 120-90 320 200v62H0z" fill="#16242f"/><path id="play" d="M330 180l100 56-100 56z" fill="#fff"/><g id="pause" fill="#fff"><rect x="30" y="418" width="8" height="24"/><rect x="44" y="418" width="8" height="24"/></g><rect x="70" y="427" width="640" height="6" rx="3" fill="#ffffff44"/><rect id="prog" x="70" y="427" width="0" height="6" rx="3" fill="#ffc857"/></svg>
+    <div class="panel" id="panel">
+      <div id="p1"><div style="font-size:26px;font-weight:700;margin-bottom:10px">Watch Party</div>Your name<div class="inp">Sam</div><div class="pb" style="background:#1d5fd1;color:#fff;border:0;margin-bottom:18px">Start a party</div>Or join with a code<div class="inp" id="code"></div><div class="pb" id="join">Join party</div></div>
+      <div id="p2" style="position:absolute;inset:20px;background:#fff"><div style="border:2px solid #d5d8dd;border-radius:8px;padding:8px 12px;margin-bottom:14px"><div style="color:#1d5fd1;font-weight:600">Movie night</div><div style="color:#5b616b">your-video-site.com</div></div><div style="display:flex;justify-content:space-between"><div class="pb" style="padding:0 14px;font-weight:700">K7PX-2MQD</div><div class="pb" style="padding:0 14px">Leave</div></div><div style="color:#5b616b;margin:14px 0 6px">Alex, Sam</div><div style="font-weight:600">Playing together</div><div style="color:#5b616b;margin-top:22px">Sam joined</div><div style="margin-top:8px"><b>Alex</b> popcorn ready?</div></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="scene big" id="s9"><h1>That’s it. Enjoy the movie.</h1><p>Leave Developer mode on and keep the watch-party folder.</p></div>
+<div id="rip"></div>
+<svg id="cur" viewBox="0 0 24 28"><path d="M3 2l17 14.500h-8l4.500 9-3.800 1.800-4.300-9L3 24z" fill="#111" stroke="#fff" stroke-width="1.600"/></svg>
+<script>
+const $=id=>document.getElementById(id), clamp=x=>Math.max(0,Math.min(1,x));
+const ease=x=>{x=clamp(x);return x*x*(3-2*x)}, on=(t,a,d=.35)=>ease((t-a)/d);
+const DURATION=52;
+// Caption n shows from CAP[n-1] until the next one.
+const CAP=[3.5,12,19,24,28.5,36,42], END=49;
+const span=(t,a,b)=>on(t,a)*(1-on(t,b));
+// Cursor stops: time it arrives, what it's on, whether it clicks there.
+const STOPS=[[4.5,'desk',0],[6.3,'zip',1],[13,'addr',1],[17.6,'addr',0],[20.8,'tog',1],[25.6,'load',1],[30.2,'r1',1],[32.4,'r1',1],[34,'sel',1],[37.8,'puzzle',1],[39.6,'pin',1],[43.4,'pinned',1],[44.6,'code',1],[46.6,'join',1]];
+const MOVE=.8;
+let centers=null;
+function center(id){const r=$(id).getBoundingClientRect();return id==='addr'?[r.left+60,r.top+16]:id==='r1'?[r.left+130,r.top+30]:id==='desk'?[1000,600]:[r.left+r.width/2,r.top+r.height/2]}
+function render(t){
+  $('s0').style.opacity=1-on(t,3.1);
+  CAP.forEach((a,i)=>$('c'+(i+1)).style.opacity=t<a?0:span(t,a+(i?.1:.2),(CAP[i+1]??END)-.15));
+  $('desk').style.opacity=span(t,3.5,11.8);
+  $('chrome').style.opacity=span(t,12.1,END-.1);
+  $('s9').style.opacity=on(t,END+.3);
+  // 1 unzip
+  const o=on(t,6.6,.6);$('out').style.opacity=o;$('out').style.transform=`translateX(${(1-o)*-60}px)`;$('arrow').style.opacity=o;$('keep').style.opacity=on(t,8,.4);
+  // 2 address
+  const url='chrome://extensions',n=Math.floor(clamp((t-13.5)/2.6)*url.length),mov=t>=42.1;
+  $('addr').textContent=mov?'your-video-site.com':url.slice(0,n);
+  $('caret').style.opacity=t>13&&t<17.2&&(t*2%2<1.3)?1:0;
+  $('ext').style.opacity=on(t,17.4,.3)*(mov?0:1);
+  // 3 developer mode
+  const k=on(t,20.9,.25),mix=(a,b)=>`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*k))})`;
+  $('tog').style.background=mix([227,227,227],[11,87,208]);$('tog').style.borderColor=mix([116,119,117],[11,87,208]);
+  $('knob').style.left=6+23*k+'px';$('knob').style.width=$('knob').style.height=16+4*k+'px';$('knob').style.background=mix([116,119,117],[255,255,255]);
+  $('tools').style.opacity=on(t,21.1,.3);
+  // 5 choose folder
+  $('dlg').style.opacity=span(t,26,34.2);
+  const inside=t>=30.5;$('dlgT').textContent=inside?'watch-party':'Downloads';$('r1t').textContent=inside?'extension':'watch-party';
+  $('r2').style.opacity=inside?1:0;$('r1').style.background=(t>30.2&&!inside)||t>32.5?'#cfe0fb':'transparent';$('sel').style.opacity=t>32.5?1:.4;
+  $('card').style.opacity=on(t,34.6,.4);
+  // 6 pin
+  $('menu').style.opacity=span(t,37.95,41);$('pin').style.fill=t>39.7?'#0b57d0':'none';$('pin').style.stroke=t>39.7?'#0b57d0':'#444';$('pinned').style.opacity=on(t,39.75,.25);
+  $('pinned').style.background=t>43.4&&t<44?'#c3cfdd':'transparent';
+  // 7 join
+  $('movie').style.opacity=mov?1:0;const p=on(t,43.6,.4);$('panel').style.transform=`translateX(${(1-p)*390}px)`;
+  $('code').textContent='K7PX-2MQD'.slice(0,Math.floor(clamp((t-44.8)/1.1)*9));
+  $('p2').style.opacity=on(t,46.8,.25);$('play').style.opacity=1-on(t,47.1,.2);$('pause').style.opacity=on(t,47.1,.2);$('prog').setAttribute('width',Math.max(0,t-47.1)*14);
+  // cursor
+  let i=STOPS.findLastIndex(s=>t>=s[0]-MOVE);const cur=STOPS[Math.max(i,0)],prev=STOPS[Math.max(i-1,0)];
+  const a=centers[prev[1]],b=centers[cur[1]],e=ease((t-(cur[0]-MOVE))/MOVE),x=a[0]+(b[0]-a[0])*e,y=a[1]+(b[1]-a[1])*e;
+  const click=STOPS.find(s=>s[2]&&t>=s[0]&&t<s[0]+.5),c=click?(t-click[0])/.5:0;
+  $('cur').style.opacity=span(t,3.7,END-.3);$('cur').style.transform=`translate(${x-5}px,${y-3}px) scale(${click?1-.18*Math.sin(Math.PI*clamp(c*2)):1})`;
+  if(click){const q=centers[click[1]];$('rip').style.left=q[0]+'px';$('rip').style.top=q[1]+'px'}
+  $('rip').style.opacity=click?1-c:0;$('rip').style.transform=`scale(${.3+c*.9})`;
+}
+$('addr').textContent='chrome://extensions';
+$('panel').style.transform='none';
+centers=Object.fromEntries(STOPS.map(s=>[s[1],center(s[1])]));
+$('addr').textContent='';
+if(!location.hash.includes('capture')){const s=performance.now();(function f(){render(((performance.now()-s)/1000)%DURATION);requestAnimationFrame(f)})()}
+else render(0);
+</script></body></html>

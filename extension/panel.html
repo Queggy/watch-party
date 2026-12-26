@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Watch Party</title>
+<link rel="stylesheet" href="panel.css">
+<body>
+<main id="start">
+  <h1>Watch Party</h1>
+  <p>Starting a party? Open the video first. Joining? You’ll get a link to it.</p>
+  <label>Your name <input id="name" maxlength="24" autocomplete="off"></label>
+  <button id="create" class="main">Start a party</button>
+  <form id="joinForm">
+    <label>Or join with a code <input id="code" maxlength="12" autocomplete="off" spellcheck="false" placeholder="K7PX-2MQD"></label>
+    <button>Join party</button>
+  </form>
+  <p id="startNotice" role="alert"></p>
+</main>
+<main id="room" hidden>
+  <a id="page" hidden><span id="pageTitle"></span><span id="pageSite"></span></a>
+  <header>
+    <button id="copy" title="Copy code"><span id="roomCode"></span></button>
+    <button id="leave">Leave</button>
+  </header>
+  <p id="members"></p>
+  <p id="status" role="status"></p>
+  <button id="useTab">Use the video in this tab</button>
+  <ol id="log"></ol>
+  <form id="chatForm">
+    <input id="chat" maxlength="500" autocomplete="off" placeholder="Message" aria-label="Message">
+    <button>Send</button>
+  </form>
+</main>
+<script src="panel.js"></script>
+</body>
+</html>

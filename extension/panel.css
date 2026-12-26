@@ -1,0 +1,25 @@
+:root { color-scheme: light dark; --line: light-dark(#d5d8dd, #3b3f46); --soft: light-dark(#5b616b, #a3a9b3); --accent: light-dark(#1d5fd1, #8ab4ff); --on-accent: light-dark(#fff, #0c1a33); }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 14px/1.45 system-ui, sans-serif; }
+main { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+h1 { font-size: 18px; margin: 0; }
+p { margin: 0; }
+label { display: grid; gap: 4px; }
+input { font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 6px; min-width: 0; width: 100%; }
+button { font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; background: transparent; cursor: pointer; }
+button.main { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+button:disabled { opacity: .5; cursor: default; }
+#joinForm { display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 12px; }
+#code { text-transform: uppercase; }
+#room { height: 100vh; }
+header { display: flex; justify-content: space-between; gap: 8px; }
+#copy { font-weight: 600; font-variant-numeric: tabular-nums; }
+#page { display: grid; padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; }
+#page:hover { border-color: var(--accent); }
+#pageTitle { color: var(--accent); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#pageSite { color: var(--soft); overflow-wrap: anywhere; }
+#members, .note { color: var(--soft); overflow-wrap: anywhere; }
+#log { list-style: none; margin: 0; padding: 0; flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; }
+#log li { overflow-wrap: anywhere; }
+#chatForm { display: flex; gap: 8px; }
